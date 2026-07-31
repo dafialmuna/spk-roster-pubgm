@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "426492409987",
+    "project_id": "spk-mobile-de4ec",
+    "storage_bucket": "spk-mobile-de4ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426492409987:android:45bb0298a886938ba743b6",
+        "android_client_info": {
+          "package_name": "com.spk.pubg.spk_pubg_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFyL-jg2c1z_tmKDI_QkBAdsG8X_isrxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426492409987:android:99ccdcee663daaefa743b6",
+        "android_client_info": {
+          "package_name": "spk.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFyL-jg2c1z_tmKDI_QkBAdsG8X_isrxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
